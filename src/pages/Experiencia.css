@@ -1,0 +1,34 @@
+/* Contenedor interno que ocupa toda la altura y centra contenido */
+.experiencia-inner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;        /* ocupa toda la altura de IonContent */
+  min-height: 100vh;   /* garantiza que ocupe la pantalla completa */
+  width: 100%;
+  box-sizing: border-box;
+  padding: 20px;
+  background-color: #0a0a0a; /* fondo oscuro como en la sumadora */
+}
+
+/* Caja del video con estilo similar a la sumadora */
+.video-box {
+  width: 90%;
+  max-width: 800px;
+  aspect-ratio: 16 / 9;   /* mantiene proporción 16:9 */
+  background-color: #a8dadc; /* fondo acuario claro */
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+/* Video iframe centrado y responsive */
+.video-iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  border-radius: 8px; /* opcional */
+}
